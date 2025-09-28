@@ -1,0 +1,289 @@
+*{
+    box-sizing: border-box;
+}
+
+.nav-link{
+    width: 100%;
+    text-transform: capitalize;
+   color: #feeda9 !important;
+   
+}
+
+.img{
+    border-right: 2px solid azure;
+    height: 80px;
+   object-fit: cover;
+}
+.img img{
+ margin-left: 10px;
+}
+#demo{
+    height: 100vh;
+}
+.active{
+    height: 100vh;
+}
+.carousel-caption{
+    background-color: rgba(48, 45, 45, 0.5);
+    margin-bottom: 20px;
+}
+.nav-item{
+    padding: 4px;
+}
+.nav-item:hover{
+    border: 1px solid #e5e2c5;
+    transition: .8s ease;
+
+}
+.height{
+    height: 50%;
+}
+.nb{
+  color: #e5e2c5;
+  background-color: #412371;
+}
+.nb:hover{
+   
+    background-color: #a98ff6;
+    color: #cec7c4;
+    border: 2px solid #1d3ed8;
+}
+.carousel-caption{
+    border: 1px solid white;
+    border-top: 1px solid transparent;
+    border-radius: 8px;
+}
+.carousel-caption .btn{
+    border: 1px solid green;
+    color: #dbd282;
+   
+}
+.carousel-caption a{
+    color: #dbd282;
+    text-decoration: none;
+}
+.carousel-caption .btn:hover{
+    color: azure;
+    background-color: #008b74;
+}
+.first{
+    background-image: linear-gradient(to bottom ,#008f7a , #008e9b);
+   
+}
+.firs{
+background-color: #005b44;
+padding: 10px;
+
+
+
+}
+.btun:hover{
+    background-color: #568259 !important;
+}
+.sec1{
+    background-color: #008d82;
+   
+    height: 100px;
+}
+.sec2{
+height: 160px;
+
+}
+
+
+.sec2 >i{
+    padding-left: 10px;
+ height: 40px;
+ 
+    border-bottom: 1px solid rgba(0, 0, 0, 0.863);
+}
+.sec3{
+       background-image: linear-gradient(to bottom,#008f7a ,#008e9b);
+}
+.sec3 span{
+    color: #231b30 !important;
+    font-size: 18px;
+}
+.social{
+    position: static;
+    font-size: 50px !important;
+    transform: translateY(-30%);
+    right: 1%;
+    z-index: 5 !important;
+ 
+}
+.social i{
+    padding-right: 20px;
+}
+.next{
+    position: absolute;
+    z-index: 10 !important;
+}
+textarea{
+    width: 100%;
+    height: 100px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    outline: none;
+}
+.sec3x{
+background-image: url('./imag/AI.jpeg');
+height: 210vh;
+background-size: cover;
+background-attachment: fixed;
+padding-top: 80px;
+
+
+}
+.chsec3x .card{
+background-color: #008b74;
+    box-shadow: 1px 8px 15px 4px #005b44;
+    margin-bottom: 20px;
+    
+
+}
+.chsec3x{
+    background-color: #008e9b;
+    
+}
+
+
+.chsec3x > i{
+    height: 50px;
+    background-color: #458da6;
+}
+
+.card::before{
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 0;
+    top: 0;
+    left: 0;
+    background-color: rgb(138, 137, 168);
+    opacity: 0;
+    z-index: 1;
+}
+.card:hover::before{
+    width: 100%;
+    height: 100%;
+    opacity: 0.3;
+    transition: 0.5s;
+}
+.card::after{
+    position: absolute;
+    content: "";
+    width: 0;
+    height: 0;
+    bottom: 0;
+    right: 0;
+    background-color: rgb(13, 6, 221);
+    opacity: 0;
+    z-index: 1;
+}
+.card:hover::after{
+    width: 100%;
+    height: 100%;
+    opacity: 0.3;
+    transition: 0.5s;
+}
+.person{
+    margin-top: 400px;
+}
+
+
+.befott{
+    width: 80%;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+.befott img{
+    padding-right: 5px;
+    
+}
+
+.app{
+    background-image: url("./imag/whatsapp.jpeg");
+    background-size: cover;
+    width: 150px;
+    height: 170px;
+}
+.app1{
+      background-image: url("./imag/instagram.jpeg");
+    background-size: cover;
+    width: 150px;
+    height: 170px; 
+}
+.app2{
+   background-image: url("./imag/ttt.jpeg");
+    background-size: cover;
+    width: 150px;
+    height: 170px;
+}
+.app3{
+   background-image: url("./imag/tel.jpeg");
+    background-size: cover;
+    width: 150px;
+    height: 170px;
+}
+[class="btn-danger"]{
+    background-color: black;
+}
+#open{
+   
+    background-color: #d1d0c7;
+    border: none;
+    border-radius: 50px;
+  height: 30px;
+width: 80px;
+text-align: center;
+margin-left: 100px;
+margin-top: 10px;
+}
+
+
+.footer img{
+    border-radius: 50%;
+}
+
+#open{
+    display: none;
+}
+
+
+
+@media (max-width:600px){
+    .carousel-item img{
+        height: 100%;
+    }
+    .btun{
+        width: 100%;
+    }
+    .sec3x{
+
+    }
+   .positon{
+    margin-top: 20px;
+   
+   }
+  .card{
+    height: 400px;
+  }
+  
+   .carde{
+    
+    margin-top: 2600px;
+    
+   }
+ 
+  
+}
+@media (max-width:500px){
+    .social{
+        font-size: 40px;
+    }
+
+    
+}
+
+

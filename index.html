@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" 
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./css/bootstrap.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Bootstarp 5</title>
+
+</head>
+<body>
+
+<!-- navbar -->
+
+<div class="nuvbar bg-success ">
+  <nav class="navbar navbar-expand-sm navbar-dark bg-success fixed-top">
+    <div class="container-fluid">
+      <div class="img d-flex align-items-center ">
+      <img src="./imag/AI.jpeg" alt="" class="rounded-circle" width="40px" height="40px">
+   <h1 class="text-warning p-4 fs-2">Technology</h1>
+  </div>
+     
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse " id="mynavbar">
+        <ul class="navbar-nav me-auto ms-5">
+          <li class="nav-item">
+            <a class="nav-link" href="#flut">flutter</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#back">backend</a>
+
+            <!-- dropdown -->
+    <li class="nav-item dropdown">
+  
+       <a class="nav-link dropdown-toggle text-light" id="navbarDropdown" href="#front" aria-expanded="false"
+    data-bs-toggle="dropdown"
+      > 
+          frontend
+  
+      </a>
+   
+      <ul class="dropdown-menu text-uppercase" style="background-color: #008b74;" aria-labelledby="navbarDropdown">
+  <li><a class="dropdown-item" href="#">html</a></li>
+  <li><a class="dropdown-item" href="#">css</a></li>
+  <li><hr class="dropdown-divider"></li>
+  <li><a class="dropdown-item" href="#">js</a></li>
+  <li><a class="dropdown-item" href="#">react</a></li>
+  <li><a class="dropdown-item" href="#">bootstrap</a></li>
+  <li><a class="dropdown-item" href="#">more...</a></li>
+  
+  
+      </ul>
+  
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#cyber">cybersecurity</a>
+          </li>
+        </ul>
+        <form class="d-flex">
+          <input class="form-control me-2" type="text" placeholder="Search">
+          <button class="btn" style="background-color: #08b999;" type="button">Search</button>
+        </form>
+        <!-- Button to Open the Modal -->
+        
+
+  <button type="button" class="btun btn  ms-1 mt-1 mt-lg-0" style="background-color: #96e6b3;" data-bs-toggle="modal" data-bs-target="#myModal">
+   log in
+  </button>
+  
+  <!-- The Modal -->
+</div>
+
+</div>
+</nav>
+<div class="modal w-100" id="myModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <!-- Modal Header -->
+      <div class="modal-header">
+        <h4 class="modal-title"><i>Log in</i></h4>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <!-- Modal body -->
+      
+<form class="">
+   <div class="form-group p-3">
+    <label for="exampleInputEmail1">Email address</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Enter your email">
+
+  </div>
+   <div class="form-group p-3">
+    <label for="exampleInputPassword1">Password</label>
+    <input type="password" class="form-control" id="exampleInputPassword1" placeholder="Password">
+  </div>
+   <div class="form-check" >
+    <input type="checkbox" class="form-check-input m-1" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Remember me</label>
+  </div>
+  <button type="button" class="btn btn-warning text-dark m-2" style="width: 450px;"><h5>Log in</h5></button>
+</form>
+     
+
+    </div>
+  </div>
+</div>
+
+</div>
+
+
+<!-- carousel -->
+<div id="demo" class="carousel slide" data-bs-ride="carousel">
+   <!-- Indicators/dots -->
+<div class="carousel-indicators">
+    <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+    <button type="button" data-bs-target="#demo" data-bs-slide-to="3"></button>
+</div>
+
+<!-- slideshow -->
+ <div class="carousel-inner text-uppercase">
+
+    <div class="carousel-item active">
+       
+
+          <img src="./imag/flutter.jpg" alt="" class="d-block w-100">
+          <div class="carousel-caption">
+              <h4>FLUTTER</h4>
+              <p class="w-75 m-auto">flutter is a popular choice for modern app development thnaks to its ease of use and high performance</p>
+              <button class="btn btn-dark"> <a href="#flut" class="">Read More</a></button>
+                 
+          </div>
+      
+
+    </div>
+
+    <div class="carousel-item">
+        <img src="./imag/back.jpg" alt="" class="d-block w-100 object-fit-contain">
+          <div class="carousel-caption">
+            <h4>BACKEND</h4>
+            <p class="m-auto w-75">the backend is essantial in modern application development ensuring that data is processed correctly and providing a smooth user experience.</p>
+            <button class="btn btn-dark"><a href="#back">Read More</a></button>
+        </div>
+    </div>
+
+    <div class="carousel-item">
+        <img src="./imag/front.png" alt="" class="d-block w-100">
+  <div class="carousel-caption">
+            <h4>FRONTEND</h4>
+            <p class=" m-auto w-75">front end is a vital part of web development focusing on improve user experience and making interaction with the website smoother</p>
+            <button class="btn btn-dark"><a href="#front">Read More</a></button>
+        </div>
+    </div>
+
+    <div class="carousel-item">
+        <img src="./imag/cyber.jpeg" alt="" class="d-block w-100 object-fit-contain">
+  <div class="carousel-caption">
+            <h4>CYBER SECURITY</h4>
+            <p class="w-75 m-auto">each type of design requieres special skills and tools, and aims to achieve a balance between beauty and fuctionality</p>
+            <button class="btn btn-dark"><a href="#cyber">Read More</a></button>
+        </div>
+    </div>
+   
+    <!-- left and right icons -->
+    <button type="button" class="carousel-control-prev" data-bs-target="#demo" data-bs-slide="prev"><i class="fa-solid fa-angles-left fs-2"></i></button> 
+    <button type="button" class="next carousel-control-next" data-bs-target="#demo" data-bs-slide="next"><i class="fa-solid fa-angles-right fs-2"></i></button>
+    <!-- icon -->
+    <div class="social position-fixed top-50 end-0 d-flex flex-column" style="color: #926c00;">
+      <i class="fa-brands fa-square-facebook  icon-item"></i>
+      <i class="fa-brands fa-square-twitter  pt-2"></i>
+      <i class="fa-brands fa-square-whatsapp  pt-2"></i>
+      <i class="fa-brands fa-square-instagram  pt-2"></i>
+      <i class="fa-brands fa-square-youtube  pt-2"></i>
+    </div>
+  </div>
+</div>
+
+<!-- section one -->
+  <div class="firs pt-3">
+    <!-- welcome -->
+    <div class=" first text ps-4 text-light pt-4 m-auto text-center w-75 rounded-2">
+      <h1 class="text-dark">Welcome</h1>
+      <p class="text-secondary-emphasis" style="color: #04004a;">Welcome to our website,
+         where we strive to provide the best services
+          and information to meet your needs and help you choose the specializations you desire.
+           We aim to provide you with the information and tools you need to achieve success and excellence in your various fields.</p>
+           <button class="btn border-light text-dark mb-3 fw-bold" style="background-color: #008d82;">Learn More</button>
+    </div>
+    <!-- the best -->
+    <div class="sec1 text-light d-flex justify-content-center align-items-center mt-4">
+      <p class=" text-capitalize text-dark mt-3 fs-2"><i>the best specialties on our website</i></p>
+    </div>
+
+    <!-- specialties -->
+    <div class="sec2 mt-5 d-flex flex-column text-capitalize">
+
+<i data-bs-toggle="collapse" data-bs-target="#dem" class="text-start d-flex justify-content-between  align-items-center" style="background-color: #008b74;">Game Programming<i class="fa-solid fa-angle-down pt-1"></i></i>
+
+<div id="dem" class="collapse text-center fs-5">
+game programming is the process of designing and developing electronic games using specialized programming languages and tools.
+</div>
+
+<i data-bs-toggle="collapse" data-bs-target="#de" class="text-start d-flex justify-content-between align-items-center" style="background-color: #008b74;">Cyber Securty<i class="fa-solid fa-angle-down pt-1"></i></i>
+
+<div id="de" class="collapse p-1 text-center fs-5" >
+cybersecurity is a set of practices and technologies aimed at protecting systems, networks,and data from cyber attacks.
+</div>
+
+<i data-bs-toggle="collapse" data-bs-target="#deq" class="text-start d-flex justify-content-between align-items-center" style="background-color: #008b74;">data analyse<i class="fa-solid fa-angle-down pt-1"></i></i>
+
+<div id="deq" class="collapse p-1 text-center fs-5">
+data analysis is a fieled that focuses on collecting, processing, and analyzing data to extract valuble information that helps in decision making
+</div>
+  </div>
+
+  <!-- transkate -->
+    <i class="d-flex justify-content-center align-items-center mt-2 text-capitalize fs-3 rounded-2" style="height: 70px; background-color: #00c0a3;">translate from arabic to english</i>
+<div class="sec3 ps-4 pe-4">
+  <div class="chsec3">
+    <p style="color: azure;">write and translate <span>press here</span></p>
+<div class=" mt-3">
+<div class=" mt-3">
+  <button type="button" class="btn btn-success opner ms-2 mb-2" id="oper" data-bs-toggle="modal" data-bs-target="#myMod">
+    Copy
+  </button>
+  <p id="open" class="opped"> copied</p>
+
+</div>
+
+<!-- The Modal -->
+<div class="modal" id="myMod">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <!-- Modal Header -->
+      <div class="modal-header">
+        <h4 class="modal-title">Modal Heading</h4>
+        <button type="button" class="btn-close close"  data-bs-dismiss="modal"></button>
+      </div>
+
+      <!-- Modal body -->
+      <div class="modal-body">
+        Modal body..
+      </div>
+
+      <!-- Modal footer -->
+      <div class="modal-footer">
+        <button type="button" class="btn btn-danger closer" data-bs-dismiss="modal">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+</div>
+<textarea class="p-3 bg-dark text-info">translate:</textarea>
+    </div>
+  </div>
+
+
+    <i class="d-flex justify-content-center align-items-center text-capitalize fs-3 rounded-2 mt-5" style="height: 70px; background-color: #00c0a3;">translate from english to arabic</i>
+<div class="sec3 ps-4 pe-4">
+
+  <div class="chsec3">
+    <p style="color: azure;">write and translate <span>press here</span></p>
+
+<div class=" mt-3">
+
+
+<div class=" mt-3">
+  
+  
+  <button type="button" class="btn btn-success opner ms-2 mb-2" id="oper" data-bs-toggle="modal" data-bs-target="#myMod">
+    Copy
+  </button>
+    <p id="open" class="opped"> copied</p>
+
+</div>
+
+<!-- The Modal -->
+<div class="modal" id="myMod">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <!-- Modal Header -->
+      <div class="modal-header">
+        <h4 class="modal-title">Modal Heading</h4>
+        <button type="button" class="btn-close close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <!-- Modal body -->
+      <div class="modal-body">
+        Modal body..
+      </div>
+
+      <!-- Modal footer -->
+      <div class="modal-footer">
+        <button type="button" class="btn btn-danger closer" data-bs-dismiss="modal">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+</div>
+<textarea class="p-3 bg-dark text-info">translate:</textarea>
+    </div>
+  </div>
+
+    <i class="d-flex justify-content-center align-items-center text-capitalize fs-3 rounded-2 mt-5" style="height: 70px; background-color: #00c0a3;">translate from arabic to german</i>
+<div class="sec3 sec22 ps-4 pe-4">
+
+  <div class="chsec3">
+    <p style="color: azure;">write and translate <span>press here</span></p>
+
+<div class=" mt-3">
+
+<div class=" mt-3">
+ 
+  
+  <button type="button" class="btn btn-success opner ms-2 mb-2" id="oper" data-bs-toggle="modal" data-bs-target="#myMod">
+    Copy
+  </button>
+    <p id="open" class="opped"> copied</p>
+
+</div>
+
+<!-- The Modal -->
+<div class="modal" id="myMod">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <!-- Modal Header -->
+      <div class="modal-header">
+        <h4 class="modal-title">Modal Heading</h4>
+        <button type="button" class="btn-close close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <!-- Modal body -->
+      <div class="modal-body">
+        Modal body..
+      </div>
+
+      <!-- Modal footer -->
+      <div class="modal-footer">
+        <button type="button" class="btn btn-danger closer" data-bs-dismiss="modal">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+</div>
+<textarea class="p-3 bg-dark text-info">translate:</textarea>
+    </div>
+  </div>
+
+</div>
+
+
+<div class="sec3x" style="margin-bottom: 300px;">
+
+<div class="chsec3x  d-flex row justify-content-center">
+ <i class="text-dark text-center d-flex justify-content-center align-items-center rounded-2 mt-3 fs-4">you can watch the best specialties here</i>
+
+
+ <div class="card mt-2 ps-1 pe-1 col-lg-3 col-8 me-3" style="width: 300px;">
+   <img src="./imag/flutter.jpg" alt="" style="height: 300px;">
+<div class="body-card ps-2">
+<div class="card-title">
+ 
+<i>Flutter</i>
+</div>
+<div class="carbtn d-flex justify-content-end me-3">
+  <button class="btn btn-success text-dark">look</button>
+</div>
+<p>Flutter are used in many popular apps, making them a popular choice among developers</p>
+</div>
+ </div>
+ <div class=" card mt-2 ps-1 pe-1 h-100 me-3 col-lg-3 col-8" style="width: 300px;">
+   <img src="./imag/back.jpg" alt=""  style="height: 300px;">
+<div class="body-card ps-2">
+<div class="card-title">
+ 
+<i>Backend</i>
+</div>
+<div class="carbtn d-flex justify-content-end me-3">
+  <button class="btn btn-success text-dark">look</button>
+</div>
+
+<p>Protecting data and ensuring that access to it is secure.</p>
+</div>
+ </div>
+ <div class="card mt-2 ps-1 pe-1 me-3 col-lg-3 col-8 " style="width: 300px;">
+   <img src="./imag/front.png" alt=""  style="height: 300px;">
+<div class="body-card ps-2">
+<div class="card-title">
+ 
+<i>Frontend</i>
+</div>
+<div class="carbtn d-flex justify-content-end me-3">
+  <button class="btn btn-success text-dark">look</button>
+</div>
+<p>To ensure that the application works well on different devices abd browsers</p>
+</div>
+ </div>
+</div>
+
+<div class="chsec3x d-flex row justify-content-center">
+ <!-- <i class="text-light bg-primary text-center d-flex justify-content-center rounded-2 h-50 mt-3">Lorem ipsum dolor sit amet consectetur.</i> -->
+
+
+ <div class="card mt-2 ps-1 pe-1 me-3 col-lg-3 col-8" style="width: 300px;">
+   <img src="./imag/cyber.jpeg" alt="" style="height: 300px;">
+<div class="body-card ps-2">
+<div class="card-title">
+ 
+<i>CyberSecurity</i>
+</div>
+<div class="carbtn d-flex justify-content-end me-3">
+  <button class="btn btn-success text-dark">look</button>
+</div>
+
+
+<p>To develop plans to deal with and respond to cyber attacks effectively.</p>
+</div>
+ </div>
+ <div class="card mt-2 ps-1 pe-1 h-100 me-3 col-lg-3 col-8" style="width: 300px;">
+   <img src="./imag/game.jpeg" alt=""  style="height: 300px;">
+<div class="body-card ps-2">
+<div class="card-title">
+ 
+<i>Game Programming</i>
+</div>
+<div class="carbtn d-flex justify-content-end me-3">
+  <button class="btn btn-success text-dark">look</button>
+</div>
+
+<p>Distributing the game on different platforms such as computer and phones</p>
+</div>
+ </div>
+ <div class="card mt-2 ps-1 pe-1 me-3 col-lg-3 col-8" style="width: 300px;">
+   <img src="./imag/data.jpeg" alt=""  style="height: 300px;">
+<div class="body-card ps-2">
+<div class="card-title">
+ 
+<i>Data analysis</i>
+</div>
+<div class="carbtn d-flex justify-content-end me-3">
+  <button class="btn btn-success text-dark ">look</button>
+</div>
+<p>Data processing to remove errors and missing data</p>
+</div>
+ </div>
+</div>
+
+
+<!-- 
+<div class="chsec3x bg-dark d-flex row justify-content-center">
+ <div class="card mt-3 ps-1 pe-1  me-3 col-lg-3" style="width: 300px;">
+   <img src="./imag/cyber.jpeg" alt="" style="height: 300px;">
+<div class="body-card">
+<div class="card-title">
+ 
+<i>CyberSecurity</i>
+</div>
+<div class="carbtn d-flex justify-content-end me-3">
+  <button class="btn btn-warning ">eeee</button>
+</div>
+
+
+<p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+</div>
+ </div>
+ <div></div>
+ <div class="card mt-3 ps-1 pe-1 me-3 col-lg-3" style="width: 300px;">
+   <img src="./imag/front.jpeg" alt=""  style="height: 300px;">
+<div class="body-card">
+<div class="card-title">
+ 
+<i>game</i>
+</div>
+<div class="carbtn d-flex justify-content-end me-3">
+  <button class="btn btn-warning">eeee</button>
+</div>
+
+<p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+</div>
+ </div>
+ <div class="card mt-3 ps-1 pe-1 me-3 col-lg-3" style="width: 300px;">
+   <img src="./imag/front.jpeg" alt=""  style="height: 300px;">
+<div class="body-card">
+<div class="card-title">
+ 
+<i>data</i>
+</div>
+<div class="carbtn d-flex justify-content-end me-3">
+  <button class="btn btn-warning ">eeee</button>
+</div>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+</div>
+ </div>
+</div> -->
+
+
+<div class="chsec3x  d-flex row justify-content-center">
+ <div class="card mt-2 ps-1 pe-1  me-3 h-100 col-lg-3 col-8" style="width: 300px;">
+   <img src="./imag/first.jpeg" alt="" style="height: 300px;">
+<div class="body-card ps-2">
+<div class="card-title">
+ 
+<i>Rebot</i>
+</div>
+<div class="carbtn d-flex justify-content-end me-3">
+  <button class="btn btn-success text-dark">look</button>
+</div>
+
+
+<p>Performing certain tasks automatically or semi-automatically</p>
+</div>
+ </div>
+ <div class="card mt-2 ps-1 pe-1 me-3 col-lg-3 col-md-5 col-8 h-100" style="width: 300px;">
+   <img src="./imag/secound.jpeg" alt=""  style="height: 300px;">
+<div class="body-card ps-2">
+<div class="card-title">
+ 
+<i>tech</i>
+</div>
+<div class="carbtn d-flex justify-content-end me-3">
+  <button class="btn btn-warning">eeee</button>
+</div>
+
+<p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+</div>
+ </div>
+</div>
+
+</div>
+ 
+
+
+
+
+<div class="carde" style="background-color: #008b74; ">
+
+  <i class="text-center text-dark"><h3 class="bg-success p-2">thanks for</h3></i>
+<div class="para d-flex justify-content-center flex-column align-items-center flex-lg-row">
+
+
+<div class="positon ms-3 text-light" style="position: relative;">
+  <div class="cardd carder" style="width:300px; height: 300px; opacity: 0.6 !important;">
+  <img class="card-img" src="./imag/abed.jpeg" alt="Card image" height="300px" >
+  <div class="card-img-overlay">
+    <h6 class="card-title">All Thanks And Appreciation</h6>
+    <p class="card-text"><i class="far fa-clock"></i> june 22 2025</p>
+  </div>
+</div>
+<div class="chpos" style="position: absolute; bottom: 2px;">
+  <img src="./imag/abed.jpeg" alt="" width="100px" height="130px" class="ms-2" style="border-radius: 10px;" >
+  <p class="ps-2">Eng Ahmad Merhi<br>Directore of Web</p>
+  
+
+</div>
+</div>
+
+
+<div class="positon ms-3 mt-xxl-4 text-light" style="position: relative;">
+  <div class="cardd carder" style="width:300px; height: 300px; opacity: 0.6 !important;">
+  <img class="card-img" src="./imag/abed.jpeg" alt="Card image" height="300px; border-radius: 10px">
+  <div class="card-img-overlay">
+ <h6 class="card-title">All Thanks And Appreciation</h6>
+<p class="card-text"><i class="far fa-clock"></i> june 22 2025</p>
+  </div>
+</div>
+<div class="chpos" style="position: absolute; bottom: 2px;">
+  <img class=" ms-2" src="./imag/abed.jpeg" alt="" width="100px" height="130px" style="border-radius: 10px;">
+ <p class="ps-2">Eng Ahmad Merhi<br>Directore of Web</p>
+
+</div>
+</div>
+<div class="positon ms-3 text-light" style="position: relative;">
+  <div class="cardd carder" style="width:300px; height: 300px; opacity: 0.6 !important;">
+  <img class="card-img" src="./imag/abed.jpeg" alt="Card image" height="300px">
+  <div class="card-img-overlay">
+    <h6 class="card-title">All Thanks And Appreciation</h6>
+    <p class="card-text"><i class="far fa-clock"></i> june 22 2025</p>
+  </div>
+</div>
+<div class="chpos" style="position: absolute; bottom: 2px;">
+  <img class="ms-2" src="./imag/abed.jpeg" alt="" width="100px" height="130px" style="border-radius: 10px;">
+  <p class="ps-2">Eng Ahmad Merhi<br>Directore of Web</p>
+
+</div>
+</div>
+</div>
+
+<h1 class="mt-5 text-center">Modern Technology</h1>
+<div class="befott d-flex mt-5 bg-success  flex-column-reverse flex-lg-row ps-2 pe-1" id="flut">
+  <div class="text ps-3 mt-2">
+<h5>Podcast Title</h5>
+<h6>Mon,May 28th 2025</h6>
+<div class="progress w-25 bg-info" style="height: 6px;">
+  <div class="progress-bar bg-dark" style="width:30%;"></div>
+</div>
+   <p> In recent years, Flutter has emerged as one of the most important 
+    frameworks for developing mobile applications. Launched by Google in 2017,
+     it enables developers to create applications that run on multiple operating 
+     systems, such as Android, iOS, and even web and desktop, using a single codebase.
+Flutter is an open-source framework based on the Dart programming language. 
+It is cross-platform, meaning it allows code to be written once and run on multiple platforms.
+ Flutter relies on a powerful graphics engine (Skia) that enables it to draw interfaces directly,
+  providing high flexibility and speed.
+       </p>
+       <div class="butt ps-3 gap-2 pb-3 d-flex">
+       <button type="button" class="btn bg-secondary"><i class="fas fa-microphone"></i> Voice</button>
+<button type="button" class="btn bg-secondary"><i class="far fa-clock"></i> Time</button>
+<button type="button" class="btn bg-secondary"><i class="fas fa-play"></i> Music</button>
+       </div>
+
+  </div>
+ 
+
+    <img src="./imag/flutter.jpg" alt="" width="300px" class="  object-fit-contain ms-2 d-none d-md-block" style="clip-path: polygon(19% 0, 100% 0, 100% 100%, 0% 100%);">
+    <img src="./imag/flutter.jpg" class="d-block d-md-none" alt="">
+  
+</div>
+
+<div class="befott d-flex mt-5 bg-success flex-column flex-lg-row ps-2" id="back">
+  <img src="./imag/back.jpg" alt="" width="250px" class="img-fluid   object-fit-cover ms-1 d-none d-md-block" style="clip-path: polygon(0 0, 80% 0, 62% 100%, 0% 100%);">
+  <img src="./imag/back.jpg" class="d-block d-md-none" alt="">
+
+  <div class="text" id>
+<h5>Podcast Title</h5>
+<h6>Mon,Monday 28th 2025</h6>
+<div class="progress w-25 bg-info" style="height: 6px;">
+  <div class="progress-bar bg-dark" style="width:30%;"></div>
+</div>
+   <p> The backend is the backbone of any application or website.
+     Without it, a user wouldn't be able to log in, save data,
+      or even view dynamic content. Therefore, the backend is 
+      essential for every developer who wants to build robust 
+      and reliable applications. The backend is the hidden part
+       of any application or website, responsible for running the internal logic,
+        processing data, communicating with the database, and ensuring that everything 
+        runs smoothly behind the scenes. In other words, if the frontend is the interface
+         the user sees and interacts with, the backend is the "brain" that manages these interactions.
+</p>
+  <div class="butt ps-3 gap-2 pb-3 d-flex">
+       <button type="button" class="btn bg-secondary"><i class="fas fa-microphone"></i>Voice</button>
+<button type="button" class="btn bg-secondary"><i class="far fa-clock"></i> Time</button>
+<button type="button" class="btn bg-secondary"><i class="fas fa-play"></i> Music</button>
+       </div>
+
+  </div>
+</div>
+
+<div class="befott d-flex mt-5 bg-success flex-column-reverse flex-lg-row ps-2" id="front">
+  <div class="text  mt-2">
+<h5>Podcast Title</h5>
+<h6>MOn,Monday 28th 2025</h6>
+<div class="progress w-25 bg-info" style="height: 6px;">
+  <div class="progress-bar bg-dark" style="width:30%;"></div>
+</div>
+   <p>
+    The frontend is the visible part of any website
+     or application—everything the user sees and interacts with: buttons,
+     menus, colors, images, text, and even animations. Simply put, it's the 
+     "user interface" that makes browsing or using an application easy and
+      engaging. The frontend is the interface through which the user sees 
+      everything that happens. Without a beautiful and organized interface,
+       even the most powerful backend system won't engage the user. 
+       Therefore, a frontend developer combines technical and creative
+        skills to create a fun and user-friendly experience.
+   </p>
+
+  <div class="butt ps-3 gap-2 pb-3 d-flex">
+       <button type="button" class="btn bg-secondary"><i class="fas fa-microphone"></i> Voice</button>
+<button type="button" class="btn bg-secondary"><i class="far fa-clock"></i> Time</button>
+<button type="button" class="btn bg-secondary"><i class="fas fa-play"></i> Music</button>
+       </div>
+
+  </div>
+  <img src="./imag/front.png" alt="" class="img-fluid   object-fit-cover ms-2 d-none d-md-block" width="300px" style="clip-path: polygon(19% 0, 100% 0, 100% 100%, 0% 100%);">
+  <img src="./imag/front.png" class="d-block d-md-none" alt="">
+</div>
+
+<div class="befott d-flex mt-5 bg-success flex-column flex-lg-row ps-2" id="cyber">
+
+    <img src="./imag/cyber.jpeg" class="img-fluid object-fit-cover d-none d-md-block " alt="" width="250px" style="clip-path: polygon(0 0, 80% 0, 62% 100%, 0% 100%);">
+<img src="./imag/cyber.jpeg" class="d-block d-md-none" alt="">
+
+  <div class="text">
+    <h5>Podcast Title</h5>
+    <h6>Mon,Monday 28th 2025</h6>
+<!-- Blue -->
+<div class="progress w-25 bg-info" style="height: 6px;">
+  <div class="progress-bar bg-dark" style="width:30%;"></div>
+</div>
+
+   <p>
+    Cybersecurity is a field concerned with protecting electronic systems,
+     networks, devices, and data from attacks or breaches.
+      As the world becomes increasingly reliant on technology and the internet,
+       cybersecurity has become a fundamental necessity for protecting
+        individuals, businesses, and even governments.
+         Cybersecurity is not just an option; it's a necessity in our 
+         digital age. It protects data, enhances trust in systems,
+          and ensures that organizations continue to operate without threats.
+           Therefore, it is considered one of the most in-demand and important
+            fields of the future.
+   </p>
+
+  <div class="buttps-3 gap-2 pb-3 d-flex">
+       <button type="button" class="btn bg-secondary"><i class="fas fa-microphone"></i> Voice</button>
+<button type="button" class="btn bg-secondary"><i class="far fa-clock"></i> Time</button>
+<button type="button" class="btn bg-secondary"><i class="fas fa-play"></i> Music</button>
+       </div>
+
+  </div>
+</div>
+
+<div class="carders d-flex justify-content-center flex-column flex-lg-row gap-lg-3 align-items-center text-light mt-3">
+  <div class="app d-flex flex-column justify-content-between text-center mt-3">
+    <h5>subscrib now</h5>
+    <p >go to link</p>
+  </div>
+  <div class="app1 d-flex flex-column  justify-content-between align-items-center mt-3">
+    <h5>subscrib now</h5>
+    <p>go to link</p>
+  </div>
+  <div class="app2 d-flex flex-column  justify-content-between align-items-center mt-3">
+    <h5>subscrib now</h5>
+    <p>go to link</p>
+  </div>
+  <div class="app3 d-flex flex-column  justify-content-between align-items-center mt-3">
+    <h5>subscrib now</h5>
+    <p>go to link</p>
+  </div>
+</div>
+
+<div class="footer bg-success  pt-5 mt-4 d-flex flex-column flex-lg-row gap-4 justify-content-center ">
+ <hr class="mt-5 text-light">
+
+<div class="car  text-light text-center">
+  <div class="tit d-flex flex-column flex-lg-row align-items-center gap-2">
+    <img src="./imag/comp.jpeg" alt="" width="150px">
+<h6 class="d-flex align-items-center">Good Company</h6>
+  </div>
+  
+  <div>
+    <p>Tel: 0000-000-000 <br>
+    address: syria <br>
+    Fax: 000 000 000</p>
+  </div>
+</div>
+
+<hr class="text-light d-lg-none">
+<div class="car  text-light text-center">
+  <div class="d-flex align-items-center flex-column flex-lg-row gap-2">
+<img src="./imag/comp.jpeg" alt="" width="150px">
+<h6 class="">Important Links</h6>
+  </div>
+
+ <div>
+    <p>To Visit Company<br>
+    Book An Appointment <br>
+    For Interview</p>
+  </div>
+
+
+</div>
+<hr class="text-light d-lg-none">
+
+<div class="car  text-light text-center">
+  <div class="d-flex align-items-center flex-column flex-lg-row gap-2">
+    <img src="./imag/comp.jpeg" alt="" width="150px">
+<h6>Our Branches</h6>
+  </div>
+
+ <div>
+    <p>First Branch In damas<br>
+    Secound Branch In Aleppo <br>
+    Last Branch In Homs</p>
+  </div>
+
+
+</div>
+
+
+
+<hr class="text-light mt-4">
+</div>
+
+<footer class="text-light fs-3 mb-1 bg-success" style="text-align: center; opacity: .3;">&copy;2025 FoodExpress. All Right Reserved. Designed By Ahmad Merhi</footer>
+</div>
+
+
+
+
+<script src="./js/popper.min.js"></script>
+<script src="./js/jquery-3.7.1.min.js"></script>
+<script src="./style.js"></script>
+    <!-- <script src="./js/bootstrap.min.js"></script> -->
+<script src="./js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
